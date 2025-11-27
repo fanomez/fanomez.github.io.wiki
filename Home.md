@@ -1,10 +1,31 @@
-# Documentation projet
+# 📘 Documentation du Projet
 
-## Installation
-1. Cloner le dépôt
-2. Compiler avec CMake
+Bienvenue sur le Wiki du projet.  
+Vous trouverez ici toutes les informations essentielles pour comprendre, installer, utiliser ou contribuer.
 
-## Architecture
-- src/
-- include/
-- docs/
+---
+
+## 📂 Structure du Wiki
+
+| Section | Contenu |
+|--------|---------|
+| Présentation du projet | Objectifs, contexte, use-cases |
+| Installation & Déploiement | Préparation de l’environnement + étapes |
+| Documentation Technique | Architecture, API, format des données |
+| Guide Développeur | Convention de code, contribution |
+| FAQ | Problèmes fréquents + solutions |
+
+---
+
+### 🔗 Accès rapide
+
+- [[Présentation du projet]]
+- [[Installation & Déploiement]]
+- [[Documentation Technique]]
+- [[Guide Développeur]]
+- [[FAQ]]
+- [[Glossaire]]
+
+---
+
+> Ce wiki est vivant — pensez à le mettre à jour régulièrement.
